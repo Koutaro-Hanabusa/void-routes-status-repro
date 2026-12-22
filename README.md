@@ -24,8 +24,8 @@ npm run repro
 A production build behaves the same:
 
 ```sh
-npx vite build
-npx vite preview
+npm run build
+npm run preview
 curl -i http://localhost:4173/api/maintenance
 ```
 
@@ -47,7 +47,7 @@ Tested with:
 └─────────┴───────────────────────────┴────────┴─────────────┴───────┘
 ```
 
-`vite build` with `vite preview` gives the same three results.
+`npm run build` with `npm run preview` gives the same three results.
 
 ## Cause
 
